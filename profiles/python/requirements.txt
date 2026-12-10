@@ -1,0 +1,16 @@
+# Week 9
+pytest==8.3.4
+pytest-cov==6.0.0
+
+# Week 12 — integration and E2E
+requests==2.32.3
+responses==0.25.3
+playwright==1.49.1
+pytest-playwright==0.6.2
+testcontainers==4.9.0
+
+# Week 13 — accessibility from Python (k6 and ZAP are run as their own tools)
+axe-playwright-python==0.1.4
+
+# Week 19 — reporting
+allure-pytest==2.13.5
